@@ -35,7 +35,7 @@ Sistema de detecção de intrusão e conformidade de EPI para operações com gu
 Ferramenta de acompanhamento de licitações públicas.
 
 ### [Autocomplefy](https://github.com/IsraelSiq/Autocomplefy)
-Autocompletador personalizado — autocomplete treinado no próprio estilo de escrita.
+Extensão Chrome (Manifest V3) em TypeScript para preenchimento conservador de formulários, com cofre criptografado local (PBKDF2-SHA-256 + AES-GCM).
 
 ### [Bastião](https://github.com/IsraelSiq/bastiao) — Agente de IA Autodidata
 Servidor pessoal de IA local: infraestrutura, documentação e agentes autônomos que aprendem sozinhos. Ver também [bastiao-autodidata](https://github.com/IsraelSiq/bastiao-autodidata).
